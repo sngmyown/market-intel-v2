@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 11:09 KST",
+  "updated_at": "2026-12-27 10:19 KST",
   "metrics": {
     "us10y": {
       "value": 5.028,
@@ -118,24 +118,31 @@
       "forecast": "—",
       "previous": "-2.1",
       "status": "upcoming"
+    },
+    {
+      "name": "Chicago PMI",
+      "actual": "미발표",
+      "forecast": "55.9",
+      "previous": "57.4",
+      "status": "upcoming"
     }
   ],
   "key_news": [
     {
-      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
-      "body": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her case has a surprising t",
+      "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to",
+      "body": "Recessions usually come with bear markets, and the best thing to do is to prepare for both in advance.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Merry Christmas to All: How Last Year’s Hottest Options Plays Stack Up Now",
-      "body": "After a volatile fourth quarter, we revisit four stocks from last Christmas’s unusually active options market. Carrier Global remains fairly valued, Hormel Foods continues to struggle, Micron Technolo",
+      "title": "Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Say",
+      "body": "There’s a case for welcoming the next bear market.",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     },
     {
-      "title": "Why Cleveland-Cliffs Stock Surged This Week",
-      "body": "A cheaper credit line and a four-year labor deal calmed nerves, but the real test of this rally is still ahead.",
+      "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Ye",
+      "body": "Bank profits are climbing and loans are growing at the fastest pace in years, yet regional bank shares keep sinking against the market. A flat yield curve, a record losing streak and a failed Indiana ",
       "tag": "market",
       "impact": "뉴스 원문을 확인하세요."
     }
